@@ -35,13 +35,15 @@ No requiere Node.js, backend, variables de entorno ni build step.
 
 Para añadir edificios Overture, importa un GeoJSON `FeatureCollection` descargado para la misma área geográfica. El importador espera coordenadas GeoJSON WGS84 (longitud, latitud).
 
+La configuración inicial usa zoom 15 y detalle de malla de 256 segmentos por tile para aprovechar los píxeles DEM disponibles sin inventar detalle adicional; la exageración vertical queda en 1×. Las distancias horizontales se corrigen por la latitud del centro para mantener una escala local en metros, por lo que áreas muy extensas siguen siendo una aproximación plana.
+
 ## Fuentes
 - Elevación: AWS Terrain Tiles, formato Terrarium: `https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png`
 - Spawnfile: `https://maps.spawnfile.io/osm/latest.json` y tiles MVT bajo el build publicado.
 - Overture: GeoParquet global publicado por Overture Maps; este frontend permite importar un extracto GeoJSON. La extracción automática desde GeoParquet no está implementada en esta versión estática.
 
 ## Limitaciones importantes
-- La calidad y resolución del DEM depende del zoom y de la cobertura de la fuente. Zoom de tesela no equivale a resolución topográfica nativa ni garantiza exactitud vertical.
+- La resolución topográfica nativa y la exactitud vertical dependen de la cobertura de Terrarium; un zoom mayor no crea datos topográficos nuevos.
 - El modelo Terrarium contiene elevación, no un levantamiento topográfico certificado.
 - Las geometrías MVT se simplifican para visualización; no se conservan estilos, etiquetas ni todos los atributos originales.
 - En esta versión, las capas Spawnfile de carreteras, agua, land y parking se representan de forma simplificada. Algunas capas puntuales y multipolígonos complejos pueden no visualizarse.

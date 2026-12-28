@@ -36,11 +36,11 @@
           <label>Longitude<input id="lon" type="number" step="any" value="-71.5807500000"></label>
         </div>
         <div class="field-grid">
-          <label>Zoom level<input id="zoom" type="number" min="1" max="17" value="14"></label>
+          <label>Zoom level<input id="zoom" type="number" min="1" max="15" value="15"></label>
           <label>Tile width<input id="tilesX" type="number" min="1" max="8" value="1"></label>
         </div>
         <label>Tile height<input id="tilesY" type="number" min="1" max="8" value="1"></label>
-        <p class="hint">El centro define la ubicación. Los tiles se distribuyen alrededor de ese punto.</p>
+        <p class="hint">El zoom 15 aprovecha la resolución máxima publicada por Terrarium. Los tiles se distribuyen alrededor del centro.</p>
       </section>
       <section class="panel">
         <div class="panel-title"><span class="num">02</span><div><b>Data sources</b><small>Global terrain and map geometry</small></div></div>
@@ -51,7 +51,7 @@
       </section>
       <section class="panel">
         <div class="panel-title"><span class="num">03</span><div><b>Geometry settings</b><small>Mesh quality and vertical appearance</small></div></div>
-        <label>Terrain detail<select id="terrainDetail"><option value="128">Balanced · 128 segments/tile</option><option value="256" selected>High · 256 segments/tile</option><option value="384">Very high · 384 segments/tile</option></select></label>
+        <label>Terrain detail<select id="terrainDetail"><option value="128">Balanced · 128 segments/tile</option><option value="256" selected>Native raster · 256 segments/tile</option></select></label>
         <label>Vertical exaggeration <output id="exaggerationValue">1.0×</output><input id="exaggeration" type="range" min="0.5" max="3" step="0.1" value="1"></label>
         <label>Default building height (m)<input id="buildingHeight" type="number" min="2" max="200" value="6"></label>
       </section>
