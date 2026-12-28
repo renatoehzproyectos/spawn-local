@@ -1,9 +1,24 @@
 <!doctype html>
 <html lang="es">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090d16"><title>Spawnfile Overture Studio</title>
-<link rel="stylesheet" href="./styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d16">
+  <meta name="description" content="Generador de terrenos 3D con datos DEM, Spawnfile y edificios Overture.">
+  <title>Spawnfile Overture Studio</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/build/three.module.js",
+        "three/addons/": "./vendor/three/addons/",
+        "@mapbox/vector-tile": "./vendor/mapbox/vector-tile.js",
+        "@mapbox/point-geometry": "./vendor/mapbox/point-geometry.js",
+        "pbf": "./vendor/pbf/pbf.js"
+      }
+    }
+  </script>
 </head>
 <body>
 <div class="app">

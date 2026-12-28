@@ -2,6 +2,19 @@
 
 Aplicación estática para Vercel. El viewport 3D usa Three.js y exporta GLB desde el navegador.
 
+## Desarrollo local
+```bash
+npm install
+npm start
+```
+
+Abre `http://127.0.0.1:4173`. Las dependencias JavaScript están incluidas en `vendor/` y fijadas en `package-lock.json`, por lo que el visor no depende de CDNs para cargar Three.js o el lector MVT.
+
+## Comprobaciones
+```bash
+npm test
+```
+
 ## Deploy en Vercel
 1. Descomprime el ZIP.
 2. Sube el contenido de esta carpeta a la raíz de un repositorio GitHub.

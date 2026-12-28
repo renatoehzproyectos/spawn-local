@@ -1,0 +1,27 @@
+{
+  "name": "spawn-local",
+  "version": "1.0.0",
+  "description": "Aplicación estática para Vercel. El viewport 3D usa Three.js y exporta GLB desde el navegador.",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "python3 -m http.server 4173",
+    "test": "node --test tests/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/renatoehzproyectos/spawn-local.git"
+  },
+  "keywords": ["threejs", "terrain", "geospatial", "static-app"],
+  "author": "renatoehzproyectos",
+  "license": "UNLICENSED",
+  "bugs": {
+    "url": "https://github.com/renatoehzproyectos/spawn-local/issues"
+  },
+  "homepage": "https://github.com/renatoehzproyectos/spawn-local#readme",
+  "dependencies": {
+    "@mapbox/vector-tile": "2.0.4",
+    "pbf": "4.0.1",
+    "three": "0.170.0"
+  }
+}
